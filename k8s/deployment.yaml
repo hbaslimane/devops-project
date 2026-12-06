@@ -13,7 +13,6 @@ spec:
         image: ghcr.io/hbaslimane/devops-project:ea50d89e1d9ce4fedffb1a9a12a97acec92331b2
         ports: [{ name: http, containerPort: 8000 }]
         env:
-        - { name: ERROR_RATE, value: "0.2" }
         - { name: DATABASE_URL, value: "sqlite:////data/scoreboard.db" }
         - name: ADMIN_TOKEN
           valueFrom: { secretKeyRef: { name: scoreboard-admin, key: token } }
