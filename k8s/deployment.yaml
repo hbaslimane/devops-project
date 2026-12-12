@@ -10,7 +10,7 @@ spec:
       securityContext: { runAsNonRoot: true, runAsUser: 10001, fsGroup: 10001 }
       containers:
       - name: app
-        image: ghcr.io/hbaslimane/devops-project:ea50d89e1d9ce4fedffb1a9a12a97acec92331b2
+        image: ghcr.io/hbaslimane/devops-project@sha256:85c074350ad316e28c9af3b6557d2262f06438edf5dcc6715f19de639116f0bb
         ports: [{ name: http, containerPort: 8000 }]
         env:
         - { name: DATABASE_URL, value: "sqlite:////data/scoreboard.db" }
